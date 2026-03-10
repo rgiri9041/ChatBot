@@ -1,0 +1,11 @@
+import pyautogui #pip install pyautogui
+import pyperclip #pip install pyperclip  // It help to take content from the clipboard  
+import time
+
+while True:
+    a = pyautogui.position()
+    print(a)
+    #1354,1064   605,210 1852,971
+    #602,125     603,976
+
+    ##75,220 75,220 73,986
